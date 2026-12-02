@@ -1,4 +1,4 @@
-|               Maui / iOS+Android / net9/10               |
+|               Maui / iOS+Android / net9/10/11               |
 |:------------------------------------------------------------------------------------------------:|
 | [![NuGet][nuget-img]][nuget-link]  ![Nuget](https://img.shields.io/nuget/dt/Vapolia.Svg) [![][demo-img]][demo-link] |
 |          [GitHub](https://github.com/vapolia/Svg-Samples)     |
