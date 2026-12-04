@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
     <PropertyGroup>
-        <TargetFramework>net8.0-ios</TargetFramework>
+        <TargetFramework>net11.0-ios</TargetFramework>
         <OutputType>Exe</OutputType>
         <Nullable>enable</Nullable>
         <ImplicitUsings>true</ImplicitUsings>
@@ -10,6 +10,6 @@
       <CodesignKey>iPhone Developer</CodesignKey>
     </PropertyGroup>
     <ItemGroup>
-        <PackageReference Include="Vapolia.Svg" Version="1.0.5" />
+        <PackageReference Include="Vapolia.Svg" Version="1.2.0-beta3" />
     </ItemGroup>
 </Project>

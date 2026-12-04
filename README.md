@@ -1,4 +1,4 @@
-|               Maui / iOS+Android / net9/10/11               |
+|               Maui / iOS+Android / net10/11               |
 |:------------------------------------------------------------------------------------------------:|
 | [![NuGet][nuget-img]][nuget-link]  ![Nuget](https://img.shields.io/nuget/dt/Vapolia.Svg) [![][demo-img]][demo-link] |
 |          [GitHub](https://github.com/vapolia/Svg-Samples)     |
@@ -16,7 +16,7 @@ Use Cases:
 
 Enterprise support available: contact [Vapolia](https://vapolia.eu)
 
-# AI Assistant Plugin (Claude Code)
+# Skills/Plugin for AI Assistant (Claude Code, Copilot, Cursor...)
 
 Get instant, context-aware help with this component directly inside your AI coding assistant — no documentation browsing required.
 
@@ -89,9 +89,9 @@ builder
                       ColorMappingSelected="ffffff=>00ff00,000000=>0000FF" 
                       />
       
-        <svg:SvgImage WidthRequest="100" Source="https://upload.wikimedia.org/wikipedia/commons/1/15/Svg.svg" />
+        <svg:SvgImage WidthRequest="100" Source="https://upload.wikimedia.org/wikipedia/commons/1/15/Svg.svg" />
 
-        <svg:SvgImage WidthRequest="100" Source="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlb..." />
+        <svg:SvgImage WidthRequest="100" Source="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlb..." />
 
         <Image Source="{svg:Svg Source=no_image_available.svg, Width=40, ColorMapping='000=>666'}"
                WidthRequest="40" />
